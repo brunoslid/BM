@@ -1,0 +1,6 @@
+{
+  "name": "Livro Vivo",
+  "description": "Sistema pessoal de captura, organização e transformação de conhecimento de leituras utilizando IA.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

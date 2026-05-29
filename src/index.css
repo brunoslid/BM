@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-alabaster-50: #f5f5f0;
+  --color-alabaster-100: #ebebe0;
+  --color-alabaster-200: rgba(90, 90, 64, 0.15);
+  --color-alabaster-300: rgba(90, 90, 64, 0.3);
+  --color-charcoal-800: #2d2d24;
+  --color-charcoal-900: #5A5A40;
+  --color-amber-gold: #5A5A40;
+  --color-olive: #5A5A40;
+}
+
+/* Custom styles for a handcrafted scholarly archive feel */
+body {
+  background-color: #f5f5f0;
+  color: #1a1a1a;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f5f5f0;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(90, 90, 64, 0.2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5A5A40;
+}
+
+.clay-card {
+  background: white;
+  border: 1px solid rgba(90, 90, 64, 0.18);
+  box-shadow: 0 4px 18px rgba(90, 90, 64, 0.05);
+  border-radius: 16px;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.clay-card:hover {
+  border-color: rgba(90, 90, 64, 0.35);
+  box-shadow: 0 8px 30px rgba(90, 90, 64, 0.1);
+}
+
+/* Vivid, readable, semantic category highlights */
+.badge-sem-amarelo {
+  background-color: #fef08a !important; /* Vivid yellow base */
+  color: #854d0e !important;
+  border: 1px solid #facc15 !important;
+}
+.badge-sem-verde {
+  background-color: #bbf7d0 !important; /* Vivid green base */
+  color: #166534 !important;
+  border: 1px solid #4ade80 !important;
+}
+.badge-sem-azul {
+  background-color: #bfdbfe !important; /* Vivid blue base */
+  color: #1e40af !important;
+  border: 1px solid #60a5fa !important;
+}
+.badge-sem-vermelho {
+  background-color: #fca5a5 !important; /* Vivid red base */
+  color: #991b1b !important;
+  border: 1px solid #f87171 !important;
+}
+.badge-sem-roxo {
+  background-color: #e9d5ff !important; /* Vivid purple base */
+  color: #6b21a8 !important;
+  border: 1px solid #c084fc !important;
+}
+.badge-sem-laranja {
+  background-color: #fed7aa !important; /* Vivid orange base */
+  color: #9a3412 !important;
+  border: 1px solid #fb923c !important;
+}
+.badge-sem-cinza {
+  background-color: #e5e7eb !important; /* Clear grey */
+  color: #374151 !important;
+  border: 1px solid #9ca3af !important;
+}
+
+/* Semi-transparent semantic backgrounds for context cards */
+.bg-sem-amarelo-light { background-color: rgba(254, 240, 138, 0.25); border-left: 4px solid #eab308; }
+.bg-sem-verde-light { background-color: rgba(187, 247, 208, 0.25); border-left: 4px solid #22c55e; }
+.bg-sem-azul-light { background-color: rgba(191, 219, 254, 0.25); border-left: 4px solid #3b82f6; }
+.bg-sem-vermelho-light { background-color: rgba(252, 165, 165, 0.25); border-left: 4px solid #ef4444; }
+.bg-sem-roxo-light { background-color: rgba(233, 213, 255, 0.25); border-left: 4px solid #a855f7; }
+.bg-sem-laranja-light { background-color: rgba(254, 215, 170, 0.25); border-left: 4px solid #f97316; }
+.bg-sem-cinza-light { background-color: rgba(229, 231, 235, 0.25); border-left: 4px solid #6b7280; }
+
+/* Enhanced, vibrant, tactile buttons */
+.btn-vivid-primary {
+  background-color: #5A5A40;
+  color: white;
+  border: 1px solid #4a4a34;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 10px rgba(90, 90, 64, 0.2);
+}
+.btn-vivid-primary:hover:not(:disabled) {
+  background-color: #6C6C4E;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(90, 90, 64, 0.3);
+}
+.btn-vivid-primary:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn-vivid-accent {
+  background-color: #d97706; /* Vivid amber */
+  color: white;
+  border: 1px solid #b45309;
+  font-weight: 600;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 10px rgba(217, 119, 6, 0.2);
+}
+.btn-vivid-accent:hover:not(:disabled) {
+  background-color: #ea580c; /* High contrast orange on hover */
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(234, 88, 12, 0.25);
+}
+
+.btn-vivid-outline {
+  background-color: white;
+  color: #5A5A40;
+  border: 1.5px solid #5A5A40;
+  font-weight: 600;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-vivid-outline:hover:not(:disabled) {
+  background-color: rgba(90, 90, 64, 0.06);
+  border-color: #6C6C4E;
+  color: #6C6C4E;
+  transform: translateY(-0.5px);
+}
+
+/* Maximizing legibility and reading metrics */
+.reading-text {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  letter-spacing: -0.011em;
+  color: #1f2937; /* Neutral 800 for high crisp contrast */
+}
+
+.clay-input {
+  background: white;
+  border: 1px solid rgba(90, 90, 64, 0.2);
+  border-radius: 10px;
+  padding: 8px 12px;
+  color: #1a1a1a;
+  transition: all 0.2s ease-in-out;
+}
+.clay-input:focus {
+  outline: none;
+  border-color: #5A5A40;
+  box-shadow: 0 0 0 2px rgba(90, 90, 64, 0.1);
+}
+
+.serif-title {
+  font-family: var(--font-serif);
+}
+
+.text-gold {
+  color: #5A5A40;
+}
+
+.bg-gold {
+  background-color: #5A5A40;
+}
+
+/* Custom design definitions corresponding to Warm Organic / Cultural */
+.border-amber-gold {
+  border-color: #5A5A40 !important;
+}
+
+.bg-charcoal-900 {
+  background-color: #5A5A40 !important;
+  color: #ffffff !important;
+}
+
+.text-charcoal-900 {
+  color: #5A5A40 !important;
+}
+
+.bg-neutral-900 {
+  background-color: #2d2d24 !important;
+}
+
+.text-neutral-200 {
+  color: #ebebe0 !important;
+}
+
+/* Animation custom utilities */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Hide scrollbar for swipeable tab bars on mobile devices */
+.scroller-hidden::-webkit-scrollbar {
+  display: none;
+}
+.scroller-hidden {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
